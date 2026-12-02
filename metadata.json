@@ -1,0 +1,6 @@
+{
+  "name": "Royal Dayamanti Palace",
+  "description": "World-class luxury hotel website, online booking architecture, editorial hospitality showcase, guest portal, and staff CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
